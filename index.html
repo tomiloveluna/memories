@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-section" id="landingPage">
+        <div class="card landing-card">
+            <h1>Hi My Love ❤️</h1>
+            <p>You make every moment precious. Let's look back at some of them.</p>
+            
+            <button class="action-button" onclick="startCountdown()">Precious Moments</button>
+
+            <h2 id="countdown" class="hidden">3</h2>
+        </div>
+    </div>
+
+    <div class="page-section hidden" id="memoriesPage">
+        <div class="card memories-card">
+            <h2>Our Photo Memories</h2>
+            <div class="photo-stack">
+                <img src="photo1.jpg" alt="Memory 1" class="photo active">
+                <img src="photo2.jpg" alt="Memory 2" class="photo">
+                <img src="photo3.jpg" alt="Memory 3" class="photo">
+                <img src="photo4.jpg" alt="Memory 4" class="photo">
+                <img src="photo5.jpg" alt="Memory 5" class="photo">
+            </div>
+            <div class="nav-buttons">
+                <button class="nav-button" onclick="prevPhoto()">Previous</button>
+                <button class="nav-button" onclick="nextPhoto()">Next</button>
+            </div>
+            <p class="small-text">Here's to many more memories together!</p>
+        </div>
+    </div>
+
+     <audio id="bgMusic" src="your-song.mp3" loop></audio>
+
+    <div class="page-section" id="landingPage">
+        <div class="card landing-card">
+            <h1>Hi My Love ❤️</h1>
+            <p>You make every moment precious. Let's look back at some of them.</p>
+            
+            <button class="action-button" onclick="startCountdown()">Precious Moments</button>
+
+            <h2 id="countdown" class="hidden">3</h2>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
